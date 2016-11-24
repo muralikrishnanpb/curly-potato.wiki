@@ -9,3 +9,5 @@ https://github.com/showcases?page=2
 https://github.com/showcases/front-end-javascript-frameworks
 
 https://github.com/showcases/devops-tools
+
+https://github.com/showcases/design-essentials
